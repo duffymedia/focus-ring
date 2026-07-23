@@ -191,13 +191,13 @@
   </div>
 
   <div class="ring-wrap">
-    <svg width="260" height="260" viewBox="0 0 260 260">
+    <svg width="260" height="260" viewBox="0 0 260 260" aria-hidden="true">
       <circle class="ring-track" cx="130" cy="130" r="115"></circle>
       <circle id="ringProgress" class="ring-progress" cx="130" cy="130" r="115"></circle>
     </svg>
-    <div class="time-display">
+    <div class="time-display" role="timer">
       <div class="time" id="timeText">25:00</div>
-      <div class="label" id="stateLabel">Ready</div>
+      <div class="label" id="stateLabel" aria-live="polite">Ready</div>
     </div>
   </div>
 
